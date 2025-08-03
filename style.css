@@ -1,0 +1,66 @@
+body {
+  font-family: 'Comic Sans MS', cursive;
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  margin: 0;
+  padding: 0;
+}
+
+.quiz-container {
+  background: rgba(255, 255, 255, 0.9);
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #ff6f61;
+  margin-bottom: 20px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+button {
+  margin-top: 20px;
+  background: #6C63FF;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5548e1;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  text-align: left;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+input[type="checkbox"], input[type="radio"] {
+  margin-right: 10px;
+}
+
+#resultBox {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #3b3b3b;
+}
